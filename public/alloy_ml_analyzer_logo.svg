@@ -1,0 +1,74 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Alloy ML Analyzer Logo</title>
+  <desc id="desc">Hexagonal crystal and machine learning network logo in muted grey green colors.</desc>
+  <defs>
+    <linearGradient id="hexGrad" x1="88" y1="80" x2="424" y2="432" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6F806A"/>
+      <stop offset="0.55" stop-color="#46534D"/>
+      <stop offset="1" stop-color="#2E3A36"/>
+    </linearGradient>
+    <linearGradient id="crystalA" x1="250" y1="162" x2="327" y2="363" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DCE4D5"/>
+      <stop offset="0.45" stop-color="#7F917C"/>
+      <stop offset="1" stop-color="#26322F"/>
+    </linearGradient>
+    <linearGradient id="crystalB" x1="184" y1="260" x2="262" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C6D1BE"/>
+      <stop offset="1" stop-color="#35423D"/>
+    </linearGradient>
+    <linearGradient id="crystalC" x1="315" y1="246" x2="405" y2="389" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C8D4BE"/>
+      <stop offset="1" stop-color="#2B3734"/>
+    </linearGradient>
+    <filter id="softShadow" x="40" y="40" width="432" height="432" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1E2723" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#softShadow)">
+    <!-- segmented hexagonal frame -->
+    <path d="M256 62 L364 124" stroke="url(#hexGrad)" stroke-width="18" stroke-linecap="round"/>
+    <path d="M394 174 L394 312" stroke="url(#hexGrad)" stroke-width="18" stroke-linecap="round"/>
+    <path d="M364 368 L256 430" stroke="url(#hexGrad)" stroke-width="18" stroke-linecap="round"/>
+    <path d="M256 430 L148 368" stroke="url(#hexGrad)" stroke-width="18" stroke-linecap="round"/>
+    <path d="M118 312 L118 174" stroke="url(#hexGrad)" stroke-width="18" stroke-linecap="round"/>
+    <path d="M148 124 L256 62" stroke="url(#hexGrad)" stroke-width="18" stroke-linecap="round"/>
+
+    <!-- crystal cluster -->
+    <path d="M260 386 L292 147 L340 285 Z" fill="url(#crystalA)"/>
+    <path d="M292 147 L340 285 L310 255 Z" fill="#2D3936" opacity="0.95"/>
+    <path d="M260 386 L292 147 L247 263 Z" fill="#82917F"/>
+    <path d="M292 147 L247 263 L277 234 Z" fill="#EEF1EA" opacity="0.82"/>
+
+    <path d="M254 386 L197 279 L225 225 L270 386 Z" fill="url(#crystalB)"/>
+    <path d="M197 279 L225 225 L232 340 Z" fill="#8D9D88"/>
+    <path d="M225 225 L270 386 L246 302 Z" fill="#D9E0D2" opacity="0.72"/>
+
+    <path d="M270 386 L331 266 L406 216 L344 386 Z" fill="url(#crystalC)"/>
+    <path d="M331 266 L406 216 L344 386 Z" fill="#34413D" opacity="0.92"/>
+    <path d="M331 266 L270 386 L373 246 Z" fill="#AEBCA7" opacity="0.88"/>
+
+    <!-- ML network, left side -->
+    <g stroke="#6F806A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M112 178 L168 214 L126 252"/>
+      <path d="M168 214 L189 286 L133 326"/>
+      <path d="M126 252 L189 286"/>
+      <path d="M168 214 L218 198"/>
+    </g>
+
+    <g fill="#6F806A" stroke="#EEF2EA" stroke-width="5">
+      <circle cx="112" cy="178" r="21"/>
+      <circle cx="126" cy="252" r="19"/>
+      <circle cx="168" cy="214" r="16"/>
+      <circle cx="189" cy="286" r="19"/>
+      <circle cx="133" cy="326" r="19"/>
+      <circle cx="218" cy="198" r="18" fill="#46534D"/>
+    </g>
+
+    <!-- key nodes on hexagon -->
+    <g fill="#6F806A" stroke="#EEF2EA" stroke-width="5">
+      <circle cx="256" cy="62" r="23"/>
+      <circle cx="256" cy="430" r="22"/>
+    </g>
+  </g>
+</svg>
